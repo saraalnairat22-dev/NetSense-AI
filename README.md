@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="assets/netsense-banner.svg" alt="NetSense AI — Network Traffic Forecasting and Anomaly Detection" width="100%" />
 
@@ -12,7 +12,7 @@
 [![Time Series](https://img.shields.io/badge/Time%20Series-Forecasting-0B8F87?style=flat-square)](#methodology)
 [![Status](https://img.shields.io/badge/Project-Academic%20Research-536DFE?style=flat-square)](#project-overview)
 
-**[Explore the repository](#repository-structure) · [Run the website](#interactive-project-website) · [Reproduce the notebook](#run-the-machine-learning-notebook)**
+**[Explore the repository](#repository-structure) · [Visit the live website](#interactive-project-website) · [Run the notebook](#run-the-machine-learning-notebook)**
 
 </div>
 
@@ -149,6 +149,14 @@ For the underlying numerical results, see the CSV files in `01_Source_Code/resul
 
 The `02_Website/` directory contains a responsive, bilingual (Arabic/English) website for presenting the project, methodology, model configuration, and experimental outputs. It includes result tables, the original plots, and a small educational residual-threshold demonstration.
 
+### 🌐 Live Website
+
+Explore the deployed bilingual website:
+
+**[NetSense AI – Live Website](https://zingy-faloodeh-5678d0.netlify.app)**
+
+The website presents the project overview, methodology, forecasting results, anomaly detection strategies, and an interactive educational demonstration.
+
 ### Run locally
 
 Python 3 is required. Open a terminal and run:
@@ -244,6 +252,7 @@ Use the notebook, dependency list, saved model files, result CSVs, and dataset a
 - **Dataset information:** `01_Source_Code/data/DATA_ACCESS.md`
 - **Presentation:** `01_Source_Code/presentation/`
 - **Bilingual website:** `02_Website/`
+- **Live website:** [NetSense AI on Netlify](https://zingy-faloodeh-5678d0.netlify.app)
 
 ---
 
